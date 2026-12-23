@@ -1,0 +1,67 @@
+name: Daily broadband scrape
+
+on:
+  schedule:
+    - cron: "0 3 * * *"        # 03:00 UTC = 8:00 AM in Pakistan. GitHub can start scheduled runs late.
+  workflow_dispatch:           # adds a "Run workflow" button
+  push:
+    branches: [main]           # redeploys when you edit the site or the manual files
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: tracker
+  cancel-in-progress: false
+
+jobs:
+  scrape-and-deploy:
+    runs-on: ubuntu-24.04      # change to "self-hosted" to run from a computer in Pakistan
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Test the parsers
+        run: python -m pytest -q
+
+      - name: Scrape
+        run: python scraper.py
+
+      - name: Save the new data
+        run: |
+          git config user.name "broadband-tracker"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add site/data.json data/tracker.db
+          git diff --cached --quiet && exit 0
+          git commit -m "Data $(TZ=Asia/Karachi date +%F)"
+          git push
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+
+      - name: Warn if no operator could be read      # marks the run red, so GitHub emails you
+        run: |
+          python - <<'PY'
+          import json, sys
+          s = [o["scrape"]["status"] for o in json.load(open("site/data.json"))["operators"]]
+          sys.exit("Every operator source failed today" if "failed" in s and not {"ok", "fallback"} & set(s) else 0)
+          PY
