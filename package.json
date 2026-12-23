@@ -1,0 +1,9 @@
+{
+  "name": "pk-broadband-tracker",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/app.jsx --outfile=site/app.js --target=es2020 --charset=utf8 && tailwindcss -c src/tailwind.config.js -i src/input.css -o site/styles.css",
+    "serve": "python3 -m http.server 8000 -d site"
+  },
+  "devDependencies": { "esbuild": "0.24.2", "tailwindcss": "3.4.17", "react": "18.3.1", "react-dom": "18.3.1" }
+}

@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{color-scheme:light dark;
+  --bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0f1e,#eef1fb);--soft:light-dark(#4c556e,#a3adc8);--line:light-dark(#d5dbec,#28304a);
+  --zone:light-dark(#eef2ff,#121829);--brand:light-dark(#1240e0,#1b3fc4);--onbrand:#fff;
+  --good:light-dark(#0a7a45,#4fd394);--bad:light-dark(#b4231f,#ff8f86);
+  --ftth:light-dark(#1240e0,#6f8dff);--dsl:light-dark(#e07a00,#ffb04d);--cable:light-dark(#0d8f8a,#4ccdc6);--fwa:light-dark(#9a3fb5,#d490ea)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+@layer base{
+  *{min-width:0}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+  h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:600}
+  a{text-decoration:underline;text-underline-offset:2px}
+  :focus-visible{outline:3px solid var(--ftth);outline-offset:2px}
+}
+@layer components{
+  .wrap{@apply mx-auto max-w-[1240px] px-4 sm:px-6}
+  .field{@apply h-11 w-full rounded border border-line bg-bg px-3 text-base text-ink}
+  .seg{@apply h-11 px-4 text-[15px] font-medium}
+  .panel{@apply border border-line rounded}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
