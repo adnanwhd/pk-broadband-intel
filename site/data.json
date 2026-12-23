@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "last_updated": "2026-12-23T15:07:16+05:00",
- "last_run": "2026-12-23T15:07:16+05:00",
+ "last_updated": "2026-12-23T15:22:55+05:00",
+ "last_run": "2026-12-23T15:22:55+05:00",
  "tracking_since": "2026-12-23T15:07:16+05:00",
  "tax": {
   "multiplier": 1.345,
@@ -9,7 +9,7 @@
  },
  "pta": {
   "status": "failed",
-  "checked_at": "2026-12-23T15:07:16+05:00",
+  "checked_at": "2026-12-23T15:22:55+05:00",
   "message": "ConnectionError"
  },
  "operators": [
@@ -39,7 +39,7 @@
    "website": "https://ptclflashfiber.com/",
    "scrape": {
     "status": "fallback",
-    "checked_at": "2026-12-23T15:07:16+05:00",
+    "checked_at": "2026-12-23T15:22:55+05:00",
     "source": "ProPakistani listing",
     "message": "ProPakistani listing: 7 offers; PTCL Flash Fiber site: site returned a maintenance or verification page"
    }
@@ -68,7 +68,7 @@
    "website": "https://stormfiber.com/plans/",
    "scrape": {
     "status": "failed",
-    "checked_at": "2026-12-23T15:07:16+05:00",
+    "checked_at": "2026-12-23T15:22:55+05:00",
     "source": null,
     "message": "ProPakistani listing: only 0 offers readable, layout may have changed"
    }
@@ -94,7 +94,7 @@
    "website": "https://nayatel.com/city-selection-internet",
    "scrape": {
     "status": "fallback",
-    "checked_at": "2026-12-23T15:07:16+05:00",
+    "checked_at": "2026-12-23T15:22:55+05:00",
     "source": "ProPakistani listing",
     "message": "ProPakistani listing: 8 offers; Nayatel site: only 0 offers readable, layout may have changed"
    }
@@ -116,7 +116,7 @@
    "website": "https://transworld-home.com/internet/",
    "scrape": {
     "status": "ok",
-    "checked_at": "2026-12-23T15:07:16+05:00",
+    "checked_at": "2026-12-23T15:22:55+05:00",
     "source": "Transworld Home site",
     "message": "Transworld Home site: 45 offers"
    }
@@ -135,7 +135,7 @@
    "website": "https://www.optix.pk/best-internet-packages/",
    "scrape": {
     "status": "failed",
-    "checked_at": "2026-12-23T15:07:16+05:00",
+    "checked_at": "2026-12-23T15:22:55+05:00",
     "source": null,
     "message": "Optix site: only 0 offers readable, layout may have changed"
    }
@@ -171,7 +171,7 @@
    "website": "https://www.connect.net.pk/",
    "scrape": {
     "status": "failed",
-    "checked_at": "2026-12-23T15:07:16+05:00",
+    "checked_at": "2026-12-23T15:22:55+05:00",
     "source": null,
     "message": "Connect site: only 0 offers readable, layout may have changed"
    }
@@ -692,8 +692,8 @@
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/ptcl-flash-fiber-packages/",
-   "source_date": "2026-06-07",
-   "last_updated": "2026-12-23T14:30:00+05:00"
+   "source_date": "2026-12-23",
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "ptcl-ftth-100",
@@ -713,8 +713,8 @@
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/ptcl-flash-fiber-packages/",
-   "source_date": "2026-06-07",
-   "last_updated": "2026-12-23T14:30:00+05:00"
+   "source_date": "2026-12-23",
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "ptcl-ftth-300",
@@ -734,8 +734,8 @@
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/ptcl-flash-fiber-packages/",
-   "source_date": "2026-06-07",
-   "last_updated": "2026-12-23T14:30:00+05:00"
+   "source_date": "2026-12-23",
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "ptcl-dsl-10",
@@ -1237,9 +1237,9 @@
    "active": true,
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
-   "source_url": "https://propakistani.pk/packages/nayatel-home-unlimited-200-mbps/",
-   "source_date": "2026-06-06",
-   "last_updated": "2026-12-23T14:30:00+05:00"
+   "source_url": "https://propakistani.pk/packages/internet-packages/nayatel-packages/",
+   "source_date": "2026-12-23",
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "nayatel-ftth-350",
@@ -1258,9 +1258,9 @@
    "active": true,
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
-   "source_url": "https://propakistani.pk/packages/nayatel-home-unlimited-350-mbps/",
-   "source_date": "2026-06-06",
-   "last_updated": "2026-12-23T14:30:00+05:00"
+   "source_url": "https://propakistani.pk/packages/internet-packages/nayatel-packages/",
+   "source_date": "2026-12-23",
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-50",
@@ -1281,7 +1281,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-75",
@@ -1302,7 +1302,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-100",
@@ -1323,7 +1323,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-150",
@@ -1344,7 +1344,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-200",
@@ -1365,7 +1365,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-250",
@@ -1386,7 +1386,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-300",
@@ -1407,7 +1407,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-500",
@@ -1428,7 +1428,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-1000",
@@ -1449,7 +1449,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-50-tv2",
@@ -1470,7 +1470,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-75-tv2",
@@ -1491,7 +1491,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-100-tv2",
@@ -1512,7 +1512,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-150-tv2",
@@ -1533,7 +1533,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-200-tv2",
@@ -1554,7 +1554,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-250-tv2",
@@ -1575,7 +1575,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "optix-ftth-75",
@@ -1848,7 +1848,7 @@
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/ptcl-flash-fiber-packages/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "ptcl-ftth-250",
@@ -1869,7 +1869,7 @@
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/ptcl-flash-fiber-packages/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "nayatel-ftth-20",
@@ -1890,7 +1890,7 @@
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/internet-packages/nayatel-packages/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "nayatel-ftth-100",
@@ -1911,7 +1911,7 @@
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/internet-packages/nayatel-packages/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-300-tv2",
@@ -1932,7 +1932,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-500-tv2",
@@ -1953,7 +1953,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-1000-tv2",
@@ -1974,7 +1974,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-50-tv3",
@@ -1995,7 +1995,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-75-tv3",
@@ -2016,7 +2016,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-100-tv3",
@@ -2037,7 +2037,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-150-tv3",
@@ -2058,7 +2058,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-200-tv3",
@@ -2079,7 +2079,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-250-tv3",
@@ -2100,7 +2100,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-300-tv3",
@@ -2121,7 +2121,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-500-tv3",
@@ -2142,7 +2142,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-1000-tv3",
@@ -2163,7 +2163,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-50-tv4",
@@ -2184,7 +2184,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-75-tv4",
@@ -2205,7 +2205,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-100-tv4",
@@ -2226,7 +2226,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-150-tv4",
@@ -2247,7 +2247,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-200-tv4",
@@ -2268,7 +2268,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-250-tv4",
@@ -2289,7 +2289,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-300-tv4",
@@ -2310,7 +2310,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-500-tv4",
@@ -2331,7 +2331,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-1000-tv4",
@@ -2352,7 +2352,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-50-tv6",
@@ -2373,7 +2373,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-75-tv6",
@@ -2394,7 +2394,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-100-tv6",
@@ -2415,7 +2415,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-150-tv6",
@@ -2436,7 +2436,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-200-tv6",
@@ -2457,7 +2457,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-250-tv6",
@@ -2478,7 +2478,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-300-tv6",
@@ -2499,7 +2499,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-500-tv6",
@@ -2520,7 +2520,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   },
   {
    "id": "transworld-ftth-1000-tv6",
@@ -2541,7 +2541,7 @@
    "source_name": "Transworld Home site",
    "source_url": "https://transworld-home.com/internet/",
    "source_date": "2026-12-23",
-   "last_updated": "2026-12-23T15:07:16+05:00"
+   "last_updated": "2026-12-23T15:22:55+05:00"
   }
  ],
  "changes": [
