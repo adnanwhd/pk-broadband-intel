@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "last_updated": "2026-12-24T08:42:25+05:00",
- "last_run": "2026-12-24T08:42:25+05:00",
+ "last_updated": "2026-12-25T08:43:03+05:00",
+ "last_run": "2026-12-25T08:43:03+05:00",
  "tracking_since": "2026-12-23T15:07:16+05:00",
  "tax": {
   "multiplier": 1.345,
@@ -9,7 +9,7 @@
  },
  "pta": {
   "status": "failed",
-  "checked_at": "2026-12-24T08:42:25+05:00",
+  "checked_at": "2026-12-25T08:43:03+05:00",
   "message": "ConnectionError"
  },
  "operators": [
@@ -39,7 +39,7 @@
    "website": "https://ptclflashfiber.com/",
    "scrape": {
     "status": "fallback",
-    "checked_at": "2026-12-24T08:42:25+05:00",
+    "checked_at": "2026-12-25T08:43:03+05:00",
     "source": "ProPakistani listing",
     "message": "ProPakistani listing: 7 offers; PTCL Flash Fiber site: site returned a maintenance or verification page"
    }
@@ -68,7 +68,7 @@
    "website": "https://stormfiber.com/plans/",
    "scrape": {
     "status": "failed",
-    "checked_at": "2026-12-24T08:42:25+05:00",
+    "checked_at": "2026-12-25T08:43:03+05:00",
     "source": null,
     "message": "ProPakistani listing: only 0 offers readable, layout may have changed"
    }
@@ -94,7 +94,7 @@
    "website": "https://nayatel.com/city-selection-internet",
    "scrape": {
     "status": "fallback",
-    "checked_at": "2026-12-24T08:42:25+05:00",
+    "checked_at": "2026-12-25T08:43:03+05:00",
     "source": "ProPakistani listing",
     "message": "ProPakistani listing: 8 offers; Nayatel site: only 0 offers readable, layout may have changed"
    }
@@ -115,10 +115,10 @@
    "coverage_note": "Cities in its website selector",
    "website": "https://transworld-home.com/internet/",
    "scrape": {
-    "status": "ok",
-    "checked_at": "2026-12-24T08:42:25+05:00",
-    "source": "Transworld Home site",
-    "message": "Transworld Home site: 45 offers"
+    "status": "failed",
+    "checked_at": "2026-12-25T08:43:03+05:00",
+    "source": null,
+    "message": "Transworld Home site: site returned a maintenance or verification page"
    }
   },
   {
@@ -135,7 +135,7 @@
    "website": "https://www.optix.pk/best-internet-packages/",
    "scrape": {
     "status": "failed",
-    "checked_at": "2026-12-24T08:42:25+05:00",
+    "checked_at": "2026-12-25T08:43:03+05:00",
     "source": null,
     "message": "Optix site: only 0 offers readable, layout may have changed"
    }
@@ -171,7 +171,7 @@
    "website": "https://www.connect.net.pk/",
    "scrape": {
     "status": "failed",
-    "checked_at": "2026-12-24T08:42:25+05:00",
+    "checked_at": "2026-12-25T08:43:03+05:00",
     "source": null,
     "message": "Connect site: only 0 offers readable, layout may have changed"
    }
@@ -692,8 +692,8 @@
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/ptcl-flash-fiber-packages/",
-   "source_date": "2026-12-24",
-   "last_updated": "2026-12-24T08:42:25+05:00"
+   "source_date": "2026-12-25",
+   "last_updated": "2026-12-25T08:43:03+05:00"
   },
   {
    "id": "ptcl-ftth-100",
@@ -713,8 +713,8 @@
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/ptcl-flash-fiber-packages/",
-   "source_date": "2026-12-24",
-   "last_updated": "2026-12-24T08:42:25+05:00"
+   "source_date": "2026-12-25",
+   "last_updated": "2026-12-25T08:43:03+05:00"
   },
   {
    "id": "ptcl-ftth-300",
@@ -734,8 +734,8 @@
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/ptcl-flash-fiber-packages/",
-   "source_date": "2026-12-24",
-   "last_updated": "2026-12-24T08:42:25+05:00"
+   "source_date": "2026-12-25",
+   "last_updated": "2026-12-25T08:43:03+05:00"
   },
   {
    "id": "ptcl-dsl-10",
@@ -1238,8 +1238,8 @@
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/internet-packages/nayatel-packages/",
-   "source_date": "2026-12-24",
-   "last_updated": "2026-12-24T08:42:25+05:00"
+   "source_date": "2026-12-25",
+   "last_updated": "2026-12-25T08:43:03+05:00"
   },
   {
    "id": "nayatel-ftth-350",
@@ -1259,8 +1259,8 @@
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/internet-packages/nayatel-packages/",
-   "source_date": "2026-12-24",
-   "last_updated": "2026-12-24T08:42:25+05:00"
+   "source_date": "2026-12-25",
+   "last_updated": "2026-12-25T08:43:03+05:00"
   },
   {
    "id": "transworld-ftth-50",
@@ -1847,8 +1847,8 @@
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/ptcl-flash-fiber-packages/",
-   "source_date": "2026-12-24",
-   "last_updated": "2026-12-24T08:42:25+05:00"
+   "source_date": "2026-12-25",
+   "last_updated": "2026-12-25T08:43:03+05:00"
   },
   {
    "id": "ptcl-ftth-250",
@@ -1868,8 +1868,8 @@
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/ptcl-flash-fiber-packages/",
-   "source_date": "2026-12-24",
-   "last_updated": "2026-12-24T08:42:25+05:00"
+   "source_date": "2026-12-25",
+   "last_updated": "2026-12-25T08:43:03+05:00"
   },
   {
    "id": "nayatel-ftth-20",
@@ -1889,8 +1889,8 @@
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/internet-packages/nayatel-packages/",
-   "source_date": "2026-12-24",
-   "last_updated": "2026-12-24T08:42:25+05:00"
+   "source_date": "2026-12-25",
+   "last_updated": "2026-12-25T08:43:03+05:00"
   },
   {
    "id": "nayatel-ftth-100",
@@ -1910,8 +1910,8 @@
    "confidence": "Estimated",
    "source_name": "ProPakistani listing",
    "source_url": "https://propakistani.pk/packages/internet-packages/nayatel-packages/",
-   "source_date": "2026-12-24",
-   "last_updated": "2026-12-24T08:42:25+05:00"
+   "source_date": "2026-12-25",
+   "last_updated": "2026-12-25T08:43:03+05:00"
   },
   {
    "id": "transworld-ftth-300-tv2",
